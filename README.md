@@ -23,7 +23,7 @@ A full-stack local AI chat application built step by step to learn how LLMs, str
 | **Frontend** | HTML, CSS, JavaScript, React 19, Vite 6, Fetch API (`ReadableStream` / SSE) |
 | **Backend** | Python 3.14, FastAPI, Uvicorn, Pydantic, `httpx`, `python-dotenv` |
 | **ORM & Database** | SQLAlchemy 2.x ORM, PyMySQL, `cryptography`, MySQL |
-| **AI Provider** | Google Gemini REST API (`gemini-2.5-flash` by default) |
+| **AI Provider** | Google Gemini REST API (`gemini-3.5-flash-lite` by default) |
 
 ---
 
@@ -114,7 +114,7 @@ Copy `backend/.env.example` to `backend/.env` and set your values:
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key_here
-GEMINI_MODEL=gemini-2.5-flash
+GEMINI_MODEL=gemini-3.5-flash-lite
 
 MAX_CONTEXT_TOKENS=4000
 

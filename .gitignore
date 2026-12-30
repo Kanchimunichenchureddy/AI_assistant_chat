@@ -1,0 +1,20 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+
+# macOS / Editors
+.DS_Store
+*.swp
